@@ -1,4 +1,7 @@
-const USE_MOCK_DATA = true;
+// Uses the real backend by default.
+// Set VITE_USE_MOCK_DATA=true in .env for offline mock mode (no backend calls).
+const USE_MOCK_DATA = import.meta.env.VITE_USE_MOCK_DATA === 'true';
+
 
 const BASE_URL = 'https://white-seahorse-266682.hostingerulessite.com/api/v1';
 
